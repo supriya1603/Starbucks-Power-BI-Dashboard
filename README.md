@@ -12,6 +12,7 @@ KPIs & Metrics: Average calories, sugar, caffeine, and protein ranges across bev
 Visualizations: Bar charts, pie charts, and category distributions to highlight nutritional trends.
 Interactivity: Tooltip functionality (Page 2) and drill-through for deeper analysis.
 Insights: Identification of top caffeine beverages, calorie-heavy categories, and global distribution patterns.
+
 🛠️ Tools & Technologies
 Power BI
 DAX (Data Analysis Expressions), New Measures
@@ -19,6 +20,7 @@ Data Modeling
 Visualization Design
 
 📂 Repository Structure
+
 Starbucks-PowerBI-Dashboard/ ├── Dashboard.pbix # Power BI dashboard file ├── Screenshots/ # Project screenshots │ ├── dashboard-overview.png │ └── tooltip-page.png ├── README.md # Project documentation └── Project-Description.txt # CV-ready project summary
 
 🚀 How to Use
